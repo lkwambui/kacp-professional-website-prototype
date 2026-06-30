@@ -1,0 +1,43 @@
+@import 'tailwindcss' source(none);
+@source '../**/*.{js,ts,jsx,tsx}';
+
+@import 'tw-animate-css';
+
+@theme inline {
+  --font-heading: 'Plus Jakarta Sans', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  --text-hero: 64px;
+  --text-hero--line-height: 1.1;
+  --text-hero--font-weight: 800;
+
+  --text-page-heading: 48px;
+  --text-page-heading--line-height: 1.2;
+  --text-page-heading--font-weight: 700;
+
+  --text-section-heading: 36px;
+  --text-section-heading--line-height: 1.25;
+  --text-section-heading--font-weight: 600;
+
+  --text-card-title: 24px;
+  --text-card-title--line-height: 1.3;
+  --text-card-title--font-weight: 600;
+
+  --text-body: 16px;
+  --text-body--line-height: 1.7;
+  --text-body--font-weight: 400;
+
+  --text-secondary: 14px;
+  --text-secondary--line-height: 1.6;
+  --text-secondary--font-weight: 400;
+
+  --text-nav: 16px;
+  --text-nav--font-weight: 500;
+
+  --text-btn: 16px;
+  --text-btn--font-weight: 600;
+
+  --shadow-card: 0 1px 3px 0 rgb(0 0 0 / 0.06), 0 1px 2px -1px rgb(0 0 0 / 0.06);
+  --shadow-card-hover: 0 4px 12px 0 rgb(0 0 0 / 0.08), 0 2px 4px -2px rgb(0 0 0 / 0.06);
+  --shadow-card-elevated: 0 8px 24px 0 rgb(0 0 0 / 0.10), 0 2px 8px 0 rgb(0 0 0 / 0.06);
+}
